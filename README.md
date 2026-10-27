@@ -12,7 +12,8 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 | 버전 | 파일 |
 |---|---|
-| 0.2.11 (최신, 공증) | [TokenStatus-0.2.11.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.11/TokenStatus-0.2.11.dmg) |
+| 0.2.12 (최신, 공증) | [TokenStatus-0.2.12.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.12/TokenStatus-0.2.12.dmg) |
+| 0.2.11 (공증) | [TokenStatus-0.2.11.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.11/TokenStatus-0.2.11.dmg) |
 | 0.2.10 (공증) | [TokenStatus-0.2.10.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.10/TokenStatus-0.2.10.dmg) |
 | 0.2.9 (공증) | [TokenStatus-0.2.9.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.9/TokenStatus-0.2.9.dmg) |
 | 0.2.8 (공증) | [TokenStatus-0.2.8.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.8/TokenStatus-0.2.8.dmg) |
@@ -38,7 +39,7 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 ## 동작 전제 (각자 본인 계정 기준, 안 된 항목은 N/A)
 
-- **Claude** : Claude Code 로그인 (첫 키체인 팝업에서 "항상 허용")
+- **Claude** : Claude Code 로그인 (첫 키체인 팝업에서 "항상 허용"). 기준은 **Claude Code CLI 로그인**이라 Claude 데스크톱 앱 계정과 다를 수 있습니다 — 카드에 표시된 계정을 확인하고, 다르면 "계정 변경"으로 맞추세요.
 - **GPT** : Codex CLI(`codex`) 설치 + 로그인 (앱이 `codex app-server`로 라이브 조회)
 - **Gemini** (앱 한도) : 드롭다운 Gemini 카드에서 "Google 로그인" 1회 (앱 안 로그인 창). Chrome/Safari 쿠키는 읽지 않으며, 세션은 앱 전용 키체인 항목에만 저장됩니다.
 - **Antigravity** : 드롭다운에서 "Antigravity 로그인" 1회 (브라우저 동의). `agy` 설치 불필요 — 앱이 자체 로그인.
