@@ -12,7 +12,8 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 | 버전 | 파일 |
 |---|---|
-| 0.2.15 (최신, 공증) | [TokenStatus-0.2.15.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.15/TokenStatus-0.2.15.dmg) |
+| 0.2.16 (최신, 공증) | [TokenStatus-0.2.16.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.16/TokenStatus-0.2.16.dmg) |
+| 0.2.15 (공증) | [TokenStatus-0.2.15.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.15/TokenStatus-0.2.15.dmg) |
 | 0.2.14 (공증) | [TokenStatus-0.2.14.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.14/TokenStatus-0.2.14.dmg) |
 | 0.2.13 (공증) | [TokenStatus-0.2.13.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.13/TokenStatus-0.2.13.dmg) |
 | 0.2.12 (공증) | [TokenStatus-0.2.12.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.12/TokenStatus-0.2.12.dmg) |
@@ -49,6 +50,13 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 > 0.2.9까지의 "Gemini" 표시는 실제로 Antigravity 한도였습니다. 0.2.10부터 Gemini 앱 한도(G)와 Antigravity 한도(A)를 따로 보여줍니다.
 
+## Claude 계정 여러 개 (0.2.16부터)
+
+1. Claude 카드에서 **"계정 추가"** 를 누르고, 브라우저에서 추가할 계정으로 로그인합니다. 브라우저가 이미 다른 계정으로 로그인되어 있으면 먼저 계정을 바꾸세요.
+2. 계정별 사용량이 한 카드에 나란히 나오고, 메뉴바에도 계정마다 표시됩니다. 카드의 글자(`C…`)를 누르면 최대 2자로 바꿀 수 있습니다.
+
+> 추가한 계정은 따로 보관되어 터미널의 Claude Code 로그인은 바뀌지 않습니다. 계정 옆 ⋯의 "계정 빼기"를 누르면 그 로그인도 함께 지웁니다. Claude 데스크톱 앱에 저장된 로그인은 읽지 않습니다.
+
 ## 세션 막대 (0.2.15부터, 기본 꺼짐)
 
 Claude · GPT(Codex) **데스크톱 앱**의 세션 상태를 항상 위에 떠 있는 막대로 보여줍니다. `답변 대기 / 진행 중 / 처리 완료` 수가 보이고, 숫자를 누르면 카드가, 카드를 누르면 해당 세션이 열립니다.
@@ -57,6 +65,8 @@ Claude · GPT(Codex) **데스크톱 앱**의 세션 상태를 항상 위에 떠 
 2. Claude와 GPT 중 볼 앱에서 **"연결"** 을 누릅니다.
    - **Claude**: `~/.claude/settings.json`에 상태를 기록하는 훅을 추가합니다. 대화 내용은 저장하지 않으며, "연결 해제"를 누르면 추가한 것만 지웁니다.
    - **GPT**: ChatGPT 앱이 남기는 Codex 작업 기록(`~/.codex`)을 읽기만 합니다. Codex 설정은 바꾸지 않습니다.
+
+Claude 앱을 여러 개 띄워 쓰면(0.2.16부터) 앱별로 구분해 해당 앱에서 세션을 엽니다. 처음 한 번 뜨는 "TokenStatus가 Claude를 제어하도록 허용" 창에서 허용해 주세요.
 
 > 터미널에서 실행한 Claude Code와 Codex, 일반 ChatGPT 대화는 표시하지 않습니다.
 
