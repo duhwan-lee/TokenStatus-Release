@@ -12,7 +12,8 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 | 버전 | 파일 |
 |---|---|
-| 0.2.16 (최신, 공증) | [TokenStatus-0.2.16.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.16/TokenStatus-0.2.16.dmg) |
+| 0.2.17 (최신, 공증) | [TokenStatus-0.2.17.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.17/TokenStatus-0.2.17.dmg) |
+| 0.2.16 (공증) | [TokenStatus-0.2.16.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.16/TokenStatus-0.2.16.dmg) |
 | 0.2.15 (공증) | [TokenStatus-0.2.15.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.15/TokenStatus-0.2.15.dmg) |
 | 0.2.14 (공증) | [TokenStatus-0.2.14.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.14/TokenStatus-0.2.14.dmg) |
 | 0.2.13 (공증) | [TokenStatus-0.2.13.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.13/TokenStatus-0.2.13.dmg) |
@@ -59,16 +60,21 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 ## 세션 막대 (0.2.15부터, 기본 꺼짐)
 
-Claude · GPT(Codex) **데스크톱 앱**의 세션 상태를 항상 위에 떠 있는 막대로 보여줍니다. `답변 대기 / 진행 중 / 처리 완료` 수가 보이고, 숫자를 누르면 카드가, 카드를 누르면 해당 세션이 열립니다.
+Claude · GPT(Codex) · Gemini(0.2.17부터) **데스크톱 앱**의 세션 상태를 항상 위에 떠 있는 막대로 보여줍니다. `답변 대기 / 진행 중 / 처리 완료` 수가 보이고, 숫자를 누르면 카드가, 카드를 누르면 해당 세션이 열립니다.
 
 1. 드롭다운에서 **"세션 막대"** 를 켭니다.
-2. Claude와 GPT 중 볼 앱에서 **"연결"** 을 누릅니다.
+2. Claude, GPT, Gemini 중 볼 앱에서 **"연결"** 을 누릅니다.
    - **Claude**: `~/.claude/settings.json`에 상태를 기록하는 훅을 추가합니다. 대화 내용은 저장하지 않으며, "연결 해제"를 누르면 추가한 것만 지웁니다.
    - **GPT**: ChatGPT 앱이 남기는 Codex 작업 기록(`~/.codex`)을 읽기만 합니다. Codex 설정은 바꾸지 않습니다.
+   - **Gemini**: Gemini 앱이 남기는 기록을 읽고, 대화 제목과 상태는 Gemini 카드의 Google 로그인으로 받습니다. 제목은 저장하지 않고 대화 내용은 읽지 않습니다. 앱 안의 Antigravity 작업도 함께 나오며, 이 카드를 누르면 Gemini 앱만 앞으로 나옵니다.
 
 Claude 앱을 여러 개 띄워 쓰면(0.2.16부터) 앱별로 구분해 해당 앱에서 세션을 엽니다. 처음 한 번 뜨는 "TokenStatus가 Claude를 제어하도록 허용" 창에서 허용해 주세요.
 
-> 터미널에서 실행한 Claude Code와 Codex, 일반 ChatGPT 대화는 표시하지 않습니다.
+> 터미널에서 실행한 Claude Code, Codex, Gemini CLI, `agy`와 일반 ChatGPT 대화, 웹이나 휴대폰에서 한 Gemini 대화는 표시하지 않습니다.
+
+## 카드 접기 (0.2.17부터)
+
+드롭다운에서 카드 이름을 누르면 한 줄로 접히고 남은 %만 보입니다. 접어도 수집과 메뉴바 표시는 그대로입니다.
 
 ## 요구 사항
 
