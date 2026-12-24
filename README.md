@@ -12,7 +12,8 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 | 버전 | 파일 |
 |---|---|
-| 0.2.14 (최신, 공증) | [TokenStatus-0.2.14.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.14/TokenStatus-0.2.14.dmg) |
+| 0.2.15 (최신, 공증) | [TokenStatus-0.2.15.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.15/TokenStatus-0.2.15.dmg) |
+| 0.2.14 (공증) | [TokenStatus-0.2.14.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.14/TokenStatus-0.2.14.dmg) |
 | 0.2.13 (공증) | [TokenStatus-0.2.13.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.13/TokenStatus-0.2.13.dmg) |
 | 0.2.12 (공증) | [TokenStatus-0.2.12.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.12/TokenStatus-0.2.12.dmg) |
 | 0.2.11 (공증) | [TokenStatus-0.2.11.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.11/TokenStatus-0.2.11.dmg) |
@@ -47,6 +48,17 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 - **Antigravity** : 드롭다운에서 "Antigravity 로그인" 1회 (브라우저 동의). `agy` 설치 불필요 — 앱이 자체 로그인.
 
 > 0.2.9까지의 "Gemini" 표시는 실제로 Antigravity 한도였습니다. 0.2.10부터 Gemini 앱 한도(G)와 Antigravity 한도(A)를 따로 보여줍니다.
+
+## 세션 막대 (0.2.15부터, 기본 꺼짐)
+
+Claude · GPT(Codex) **데스크톱 앱**의 세션 상태를 항상 위에 떠 있는 막대로 보여줍니다. `답변 대기 / 진행 중 / 처리 완료` 수가 보이고, 숫자를 누르면 카드가, 카드를 누르면 해당 세션이 열립니다.
+
+1. 드롭다운에서 **"세션 막대"** 를 켭니다.
+2. Claude와 GPT 중 볼 앱에서 **"연결"** 을 누릅니다.
+   - **Claude**: `~/.claude/settings.json`에 상태를 기록하는 훅을 추가합니다. 대화 내용은 저장하지 않으며, "연결 해제"를 누르면 추가한 것만 지웁니다.
+   - **GPT**: ChatGPT 앱이 남기는 Codex 작업 기록(`~/.codex`)을 읽기만 합니다. Codex 설정은 바꾸지 않습니다.
+
+> 터미널에서 실행한 Claude Code와 Codex, 일반 ChatGPT 대화는 표시하지 않습니다.
 
 ## 요구 사항
 
