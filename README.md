@@ -12,7 +12,8 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 | 버전 | 파일 |
 |---|---|
-| 0.2.17 (최신, 공증) | [TokenStatus-0.2.17.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.17/TokenStatus-0.2.17.dmg) |
+| 0.2.18 (최신, 공증) | [TokenStatus-0.2.18.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.18/TokenStatus-0.2.18.dmg) |
+| 0.2.17 (공증) | [TokenStatus-0.2.17.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.17/TokenStatus-0.2.17.dmg) |
 | 0.2.16 (공증) | [TokenStatus-0.2.16.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.16/TokenStatus-0.2.16.dmg) |
 | 0.2.15 (공증) | [TokenStatus-0.2.15.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.15/TokenStatus-0.2.15.dmg) |
 | 0.2.14 (공증) | [TokenStatus-0.2.14.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.14/TokenStatus-0.2.14.dmg) |
@@ -67,6 +68,8 @@ Claude · GPT(Codex) · Gemini(0.2.17부터) **데스크톱 앱**의 세션 상�
    - **Claude**: `~/.claude/settings.json`에 상태를 기록하는 훅을 추가합니다. 대화 내용은 저장하지 않으며, "연결 해제"를 누르면 추가한 것만 지웁니다.
    - **GPT**: ChatGPT 앱이 남기는 Codex 작업 기록(`~/.codex`)을 읽기만 합니다. Codex 설정은 바꾸지 않습니다.
    - **Gemini**: Gemini 앱이 남기는 기록을 읽고, 대화 제목과 상태는 Gemini 카드의 Google 로그인으로 받습니다. 제목은 저장하지 않고 대화 내용은 읽지 않습니다. 앱 안의 Antigravity 작업도 함께 나오며, 이 카드를 누르면 Gemini 앱만 앞으로 나옵니다.
+
+막대에 마우스를 올리면 톱니 버튼이 나옵니다(0.2.18부터). 여기서 모양(기본 / 짧게 / 숫자만 / 세로), 크기, 색과 Claude의 버튼 질문을 `답변 대기`에 두는 기간을 고릅니다.
 
 Claude 앱을 여러 개 띄워 쓰면(0.2.16부터) 앱별로 구분해 해당 앱에서 세션을 엽니다. 처음 한 번 뜨는 "TokenStatus가 Claude를 제어하도록 허용" 창에서 허용해 주세요.
 
