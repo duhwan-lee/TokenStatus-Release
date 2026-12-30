@@ -12,7 +12,8 @@ Claude · GPT(Codex) · Gemini · Antigravity의 **잔여 사용량**을 macOS �
 
 | 버전 | 파일 |
 |---|---|
-| 0.2.18 (최신, 공증) | [TokenStatus-0.2.18.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.18/TokenStatus-0.2.18.dmg) |
+| 0.2.19 (최신, 공증) | [TokenStatus-0.2.19.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.19/TokenStatus-0.2.19.dmg) |
+| 0.2.18 (공증) | [TokenStatus-0.2.18.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.18/TokenStatus-0.2.18.dmg) |
 | 0.2.17 (공증) | [TokenStatus-0.2.17.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.17/TokenStatus-0.2.17.dmg) |
 | 0.2.16 (공증) | [TokenStatus-0.2.16.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.16/TokenStatus-0.2.16.dmg) |
 | 0.2.15 (공증) | [TokenStatus-0.2.15.dmg](https://github.com/duhwan-lee/TokenStatus-Release/releases/download/v0.2.15/TokenStatus-0.2.15.dmg) |
